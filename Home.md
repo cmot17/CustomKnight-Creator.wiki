@@ -29,22 +29,19 @@
     * All root folders
         * This will show you the status of every animation and duplicate frames in them
         * It's recommended to do this every once in a while - at minimum, at the end of finishing all of the atlases/spritesheets in a root folder
-d.	This helps to make sure you didn’t miss anything, as well as catch any duplicate frames that might be _between_ two atlases or root folders
-3.	Intepreting what it tells you
-a.	Regardless of which method you’re using, CKC will tell you at a glance where you might have duplicate sprites.
-b.	Green, or a check mark, means that your sprites are not vanilla (AKA you’ve edited them) and that all duplicates match each other
-c.	Yellow, or (fill in), means that your sprites are not vanilla, BUT some of them are mismatching, aka—you have not matched the duplicates yet
-d.	Red, or an x mark, means that you have done nothing to these sprites so far—they are matching, but they are also vanilla. These are animations you haven’t worked on yet.
-4.	Actually duplicating sprites
-a.	Once you’ve found sprites you want to match duplicates on with whichever method, you have two options: “Select Main Copy” or “Autoreplace all”.
-b.	Select main copy lets you manually scroll through the frames on the right column and decide which one you want to be the actual sprite—there can only be one, so pick whichever one you want to be used.
-c.	“Autoreplace all” will do this for you—it picks whichever sprite you’ve most recently saved over. This is faster and easier, but you do want to make sure that it is actually the one you want! 
-d.	This is mostly relevant if you know that you have multiple versions of the same sprite—either because you forgot or didn’t notice they’re the same, you updated them at some point, etc.
-e.	“Autoreplace all” will ALWAYS override with the most recent sprite, and unless you have saved backups yourself, your older version will not be recoverable.
-d.	Packing your sprites
-i.	Packing your sprites takes all of the individual sprites you’ve saved and recombines them into spritesheets the game can read.
-ii.	I recommend doing this relatively frequently—it’s a good morale booster to see your progress like that, but it’s also mandatory for using or testing your skin in the game
-iii.	When you’re ready to pack, all you need to do is make sure your output folder is set to where you want it to go and click “pack”
-iv.	The window will appear to freeze up for a moment and the output log will say “Packing sprites…”, then “Done Packing”.
-v.	Once you do that, you can navigate to your output folder and see the packed spritesheets
+* Interpreting what it shows you
+    * Regardless of which method you’re using, CustomKnight Creator will tell you at a glance where you might have duplicate sprites.
+    * Green, or a check mark, means that your sprites are not vanilla (AKA you’ve edited them) and that all duplicates match each other
+    * Yellow, or (fill in), means that your sprites are not vanilla, BUT some of them are mismatching, aka—you have not matched the duplicates yet
+    * Red, or an X, means that you have done nothing to these sprites so far — they are matching, but they are also vanilla. These are animations you haven’t worked on yet.
+* Duplicating sprites
+    * Once you’ve found sprites you want to match duplicates on with whichever method, you have two options: “Select Main Copy” or “Autoreplace all”.
+    * "Select main copy" lets you manually scroll through the frames on the right column and decide which one you want to be the actual sprite - there can only be one, so pick whichever one you want to be used.
+    * “Autoreplace all” is a much more dangerous option, **you can easily delete sprites by accident with this, be careful**. That being said, it will replace duplicates for you — it picks whichever sprite you’ve most recently saved over. This is faster and easier, but you do want to make sure that it is actually the one you want! 
+        * “Autoreplace all” will **ALWAYS** override with the most recent sprite, and unless you have saved backups yourself, your older version will not be recoverable.
+### Packing your sprites
+* Packing your sprites takes all of the individual sprites you’ve saved and recombines them into spritesheets the game can read.
+* When you’re ready to pack, all you need to do is make sure your output folder is set to where you want it to go and click “pack”
+* The window might appear to freeze up for a moment and the output log will say “Packing sprites…”, then “Done Packing”.
+* Once you do that, you can navigate to your output folder and view the packed spritesheets
 
