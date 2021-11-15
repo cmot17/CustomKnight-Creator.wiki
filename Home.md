@@ -13,13 +13,13 @@
 6. Set your “output” folder (this is where packed spritesheets go)
 
 ## Usage after setup
-### Previewing animations:
+### Previewing animations
 * Click “Play animation” to play the animation once
     * This is useful for looking at differences between two or three frames and comparing them to each other.
 * Click “Autoplay” to automatically play any animations you click on as well as to loop them infinitely
     * If you want to stop the playing/looping, just click again
     * This is useful for quick previewing as well as checking animation smoothness and consistency
-### Checking duplicates:
+### Checking duplicates
 * HK reuses many sprites in multiple animations.
 * It is useful to check for and replace duplicate frames - it saves you work and helps keeps your animations consistent.
 * There are two ways to do this: animation-side and across all of the root folders you have loaded.
