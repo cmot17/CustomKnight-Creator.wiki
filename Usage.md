@@ -1,5 +1,5 @@
 ## How to set up Customknight Creator
-1. Download the sprites folder from the Google Drive (or the parts of it that you want)
+1. Download the sprites folder from the [Google Drive](https://drive.google.com/drive/folders/1L0MNDMQE6s40zVF132zjwYjc-bSaBYDv) (or the parts of it that you want)
 2. Click Add, then navigate to your “Root folder”
    
    Root folders are sets of animations and usually include multiple spritesheets. “Knight” is the main one, but there are others.
