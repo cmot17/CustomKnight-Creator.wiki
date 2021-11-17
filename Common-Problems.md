@@ -17,4 +17,4 @@ It's not in the sprites themselves, but for some reason in the code, Team Cherry
 Make sure the brightness in the game is set to 100%. The lighting engine also adds effects on top of the knight depending on where you are, so it might look different.
 
 ## Other issues
-Open an issue on this GitHub, or DM me (cmot#0398) or Maverick (Maverick#2345) on Discord.
+Open an issue on this GitHub, or DM me (cmot#0398) on Discord.
